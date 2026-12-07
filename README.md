@@ -20,6 +20,12 @@ ejecuta con el comando
 paremetro
 Esteban 1536m 800 600 26.3
 Usuario  RAM   Resolu. Version
+para ejecutarlo desde cualquier lugar en terminal: modifica ~/.bashrc
+y agrega // export PATH="$PATH:/mnt/raid0/.minecraft/" // 
+(si minecraft esta en esa direccion)
+(se borra el ".sh"para usar solo "minecraft")
+actualizar registro de variable con //source ~/.bashrc//
+comprobar si se agrego con //echo "$PATH"//
 ![1](1.gif)
 ![1](1.png)
 ![2](2.png)
