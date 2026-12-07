@@ -22,7 +22,7 @@ Esteban 1536m 800 600 26.3
 Usuario  RAM   Resolu. Version
 ![1](1.gif)
 ![1](1.png)
-![1](2.png)
-![1](3.png)
-![1](4.png)
-![1](5.png)
+![2](2.png)
+![3](3.png)
+![4](4.png)
+
